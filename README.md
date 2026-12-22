@@ -54,6 +54,8 @@ Standalone applications released by the TAK Product Center (TPC) on the Google P
 * **taky**, a simple Python TAK Server. - [GitHub](https://github.com/tkuester/taky)
 * **MultiTAK**, a simple TAK server written in Javascript that relays messages between networks and servers. - [GitHub](https://github.com/vidterra/multitak)
 * **OpenTAKRouter**, an Open Source Cursor-on-Target router with support for ATAK. (w/ native Windows 10 support) - [GitHub](https://github.com/darkplusplus/opentakrouter/releases)
+* **OpenTAKServer**, an open source TAK Server for ATAK, iTAK, and WinTAK written in Python, with a web UI, client certificate enrollment, data packages and video streaming. It runs on servers and single-board computers such as the Raspberry Pi. Released under the GPL-3.0. - [GitHub](https://github.com/brian7704/OpenTAKServer), [Docs](https://docs.opentakserver.io)
+* **C4 Raven**, a free, self-hosted TAK server for ATAK, iTAK, WinTAK and TAKX, written in Python and built on OpenTAKServer. It installs with one command on Ubuntu or Rocky/RHEL 9, in Docker or Podman, or from an offline bundle, and includes a web admin console, QR code device enrollment and Federation Hub support. Released under the GPL-3.0. - [GitHub](https://github.com/C4-Raven/c4raven-server-setup), [Docs](https://c4-raven.github.io)
 
 ## TAK Server Providers (Commercial / Paid)
 * **PAR TeamConnect**, _TeamConnect- Sit(x)™ is a Next Generation TAK Server-as-a-Service solution hosted in the FedRAMP compliant AWS GovCloud_ - [Website](https://parteamconnect.com)
