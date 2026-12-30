@@ -58,6 +58,7 @@ Standalone applications released by the TAK Product Center (TPC) on the Google P
 ## TAK Server Providers (Commercial / Paid)
 * **PAR TeamConnect**, _TeamConnect- Sit(x)™ is a Next Generation TAK Server-as-a-Service solution hosted in the FedRAMP compliant AWS GovCloud_ - [Website](https://parteamconnect.com)
 * **ArgusTAK**, _a cloud based TAK server that's simple, secure and reliable_ - [Website](https://argustak.com)
+* **TAKGRID**, _hosted official TAK Server with CloudTAK, chat and video on every plan_ - [Website](https://takgrid.com/)
 
 ## TAK Development Tools & Server-Side Stuff
 * **FreeTAKServer Manager**, a Windows FTS Installer / Uninstaller GUI - [Github](https://github.com/Cale-Torino/FreeTAKServer_Manager)
